@@ -8,7 +8,7 @@ This repository holds **connection docs and client configs only**. Artifact Publ
 
 Artifact Publisher gives an AI agent a place to put the HTML it makes. The agent sends one self-contained HTML document (up to 10 MiB) through a remote MCP server and gets back a stable, unlisted link: anyone with the link can open it in a browser without an account, and it is not listed, searched or indexed. Reviewers can leave page-level comments, with no account needed to comment on public links; the agent reads them with `get_feedback` and answers with `reply_to_feedback`. `update_artifact` adds a new version behind the same link, and `revoke_artifact` stops serving it. Pages render in a sandbox with no network access, so everything must be inline.
 
-Free plan available; see https://artifactpublisher.com/pricing/.
+Free plan available.
 
 ## Connect
 
@@ -154,7 +154,6 @@ A `401` on a tool call means the key is missing, wrong or revoked. Check that th
 
 - Docs: https://artifactpublisher.com/docs/
 - MCP reference: https://artifactpublisher.com/docs/mcp/
-- Pricing: https://artifactpublisher.com/pricing/
 - Privacy: https://artifactpublisher.com/privacy/
 - Imprint: https://artifactpublisher.com/imprint/
 - Terms: https://artifactpublisher.com/terms/
